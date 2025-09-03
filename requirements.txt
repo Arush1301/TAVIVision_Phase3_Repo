@@ -1,0 +1,8 @@
+numpy
+pydicom
+SimpleITK
+nibabel
+scikit-image
+scipy
+tqdm
+matplotlib

@@ -1,0 +1,4 @@
+data/
+data/*.nii.gz
+data/sample_case/
+data/sample_case/*.nii.gz
